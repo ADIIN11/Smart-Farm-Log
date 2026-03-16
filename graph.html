@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Farm Log Graphs</title>
+  <link rel="stylesheet" href="graph.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>📊 Farm Log Analytics</h1>
+  <p id="graph-title"></p>
+<div class="chart-container">
+  <div class="chart-box wide">
+    <canvas id="expenses-chart"></canvas>
+  </div>
+  <div class="chart-box narrow">
+    <canvas id="livestock-chart"></canvas>
+  </div>
+</div>
+
+<div class="revenue-section">
+  <h3>💰 Enter Revenue</h3>
+  <input type="number" id="revenue-input" placeholder="Enter revenue ₹" />
+  <button id="calculate-profit-btn">Calculate Profit</button>
+  <p id="profit-display"></p>
+</div>
+
+
+
+  <script src="graph.js"></script>
+</body>
+
+</html>

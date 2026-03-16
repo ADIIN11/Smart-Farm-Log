@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Space Drifter Login</title>
+  <link rel="stylesheet" href="sign_in_styles.css">
+  <script src="log_in.js" defer></script>
+
+</head>
+<body>
+  <div class="logo-container">
+    <img src="sign_image/logo.png" alt="Space Drifter Logo">
+  </div>
+
+  <div class="login-container">
+    <h2>Log In</h2>
+   <form id="login-form">
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button type="submit">Log In</button>
+    </form>
+
+    <div class="divider">or</div>
+
+    <button class="google-signin" onclick="window.location.href='/auth/google'">
+      <img src="sign_image/google_sign_in_image.png" alt="Google Logo"> Sign in with Google
+    </button>
+
+ <div class="divider">or</div>
+
+ <button class="alt-login" type="button" onclick="location.href='sign_in.html'">
+  Create New Account
+</button>
+
+
+  </div>
+</body>
+</html>

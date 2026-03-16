@@ -1,0 +1,131 @@
+body { 
+  font-family: Arial, sans-serif; 
+  color: #F6F1D5; /* Metallic gold accent */ 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center;
+  height: 100vh; 
+  margin: 0; 
+  animation: windShift 4s infinite alternate ease-in-out;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+@keyframes windShift {
+  0% {
+    background-image: url('sign_image/B1.png'); /* calm state */
+  }
+  100% {
+    background-image: url('sign_image/Background4.png'); /* wind-blown state */
+  }
+}
+
+
+
+
+.logo-container { margin-bottom: 20px; } 
+
+.logo-container img { max-width: 300px; height: auto; } 
+
+.login-container { 
+  background-color: #5d284d; 
+  padding: 40px; 
+  border-radius: 8px; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6); 
+  width: 300px; 
+  border: 1px solid #F7374F; } 
+
+.login-container h2 { text-align: center; margin-bottom: 24px; color: #F6F1D5; }
+
+.login-container input[type="email"],
+
+.login-container input[type="password"] { 
+    width: 100%; 
+    padding: 10px; 
+    margin: 8px 0 16px; 
+    border: 1px solid #F7374F;
+    border-radius: 4px; 
+    background-color: #522546; 
+    color: #fff;
+ } 
+.login-container input::placeholder { color: #F7374F; } 
+.login-container button { 
+  width: 100%; 
+  padding: 10px; 
+  background-color: #F6F1D5; 
+  color: #522546; 
+  border: none; 
+  border-radius: 4px; 
+  cursor: pointer; 
+  font-weight: bold; 
+} 
+
+.login-container button:hover {
+     background-color: #F7374F; 
+    }
+
+
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 16px 0;
+  color: #F7374F;
+  font-size: 14px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #F7374F;
+  margin: 0 8px;
+}
+
+.divider span {
+  padding: 0 8px;
+}
+
+.google-signin {
+  width: 100%;
+  padding: 10px;
+  background-color: #ffffff;
+  color: #522546;
+  border: 1px solid #F7374F;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.google-signin img {
+  width: 20px;
+  height: 20px;
+}
+
+.google-signin:hover {
+  background-color: #f5f5f5;
+}
+
+.alt-login {
+  width: 100%;
+  padding: 10px;
+  background-color: transparent;
+  color: #F6F1D5;
+  border: 1px solid #F6F1D5;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.alt-login:hover {
+  background-color: #F6F1D5;
+  color: #522546;
+}

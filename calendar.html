@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Farm Log</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="calendar.css" />
+  <script src="calendar.js?v=2" defer></script>
+
+</head>
+<body class="page-body">
+  <div class="container">
+    <header class="header">
+      <h1 class="title">SMART FARM LOG</h1>
+      <p class="subtitle">Log all your daily activities</p>
+    </header>
+
+    <div class="main-grid">
+      <!-- Calendar Section -->
+      <div class="calendar-panel">
+        <div class="calendar-nav">
+          <button id="prev-month-btn" class="nav-btn">←</button>
+          <h2 id="current-month-year" class="month-label"></h2>
+          <button id="next-month-btn" class="nav-btn">→</button>
+        </div>
+        <div class="weekday-row">
+          <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+        </div>
+        <div id="calendar-grid" class="calendar-grid"></div>
+      </div>
+
+      <!-- Farm Log Details Section -->
+      <div class="details-panel">
+  <h3 class="details-title">Details for <span id="selected-date-display" class="highlight"></span></h3>
+
+<button id="add-log-btn" class="action-btn">Add Data</button>
+
+
+<div id="log-container">
+  <h4 class="section-heading">Farm Log</h4>
+  <p id="no-log-msg" class="empty-msg hidden">Data for this day.</p>
+  <ul id="log-list" class="reminder-list"></ul>
+</div>
+
+<!-- 📅 Month Graph Button -->
+<button id="month-graph-btn" class="action-btn">Select Month</button>
+<div id="month-picker" class="form-group hidden">
+  <label for="month-select">Choose Month:</label>
+  <input type="month" id="month-select" />
+  <button id="view-month-graph" class="action-btn">View Month Graph</button>
+</div>
+
+<!-- 📆 Range Graph Button -->
+<button id="range-graph-btn" class="action-btn">Select Date Range</button>
+<div id="range-picker" class="form-group hidden">
+  <label>From:</label>
+  <input type="date" id="start-date" />
+  <label>To:</label>
+  <input type="date" id="end-date" />
+  <button id="view-range-graph" class="action-btn">View Range Graph</button>
+</div>
+
+
+<div id="weather-info" class="weather-box">
+  <strong>🌤️ Weather:</strong> <span id="weather-text">Loading...</span>
+</div>
+
+</div>
+
+    </div>
+  </div>
+
+  <!-- Farm Log Modal -->
+  <div id="farm-log-modal" class="modal">
+
+    <div class="modal-content">
+      <h2 class="modal-title">Log Farm Activity</h2>
+      <form id="farm-log-form">
+        <!-- Crop Section -->
+        <div class="form-group">
+          <label for="crop-type" class="form-label">Crop Planted</label>
+          <input type="text" id="crop-type" class="form-input" placeholder="e.g., Rice, Wheat" />
+        </div>
+
+        <!-- Expense Section -->
+        <div class="form-group">
+          <label class="form-label">Expenses (₹)</label>
+          <input type="number" id="expense-water" class="form-input" placeholder="Water" />
+          <input type="number" id="expense-fertilizer" class="form-input" placeholder="Fertilizers" />
+          <input type="number" id="expense-seeds" class="form-input" placeholder="Seeds" />
+        </div>
+
+        <!-- Livestock Section -->
+      <!-- 🐄 Dynamic Livestock Section -->
+<div class="form-group">
+  <label class="form-label">Livestock Entries</label>
+  <div id="livestock-list" class="livestock-list">
+    <!-- Entries will be injected here -->
+  </div>
+  <button type="button" id="add-livestock-btn" class="add-btn">+ Add Animal</button>
+</div>
+
+        <!-- Actions -->
+        <div class="form-actions">
+          <button type="button" id="cancel-log-btn" class="cancel-btn">Cancel</button>
+          <button type="submit" class="save-btn">Save Log</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
